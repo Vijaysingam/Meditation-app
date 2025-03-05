@@ -1,0 +1,15 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Solid background color (black) -->
+    <solid android:color="#FF000000" /> <!-- Black color -->
+
+    <!-- Rounded corners -->
+    <corners android:radius="16dp" /> <!-- Adjust the radius for more/less rounding -->
+
+    <!-- Optional: Add a stroke (border) -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFFFFFFF" /> <!-- White border (you can change this) -->
+
+</shape>

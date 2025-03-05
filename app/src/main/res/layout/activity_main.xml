@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="@drawable/background_image"> <!-- Set a calming background -->
+
+    <!-- Header Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Meditate"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Personalized Meditation Button -->
+    <Button
+        android:id="@+id/btn_personalized_meditation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🧘 Personalized Meditation"
+        android:padding="15dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/button_background"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Guided Meditation Button -->
+    <Button
+        android:id="@+id/btn_guided"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📖 Guided Meditation"
+        android:padding="15dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/button_background"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Breathing Exercise Button -->
+    <Button
+        android:id="@+id/btn_breathing"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌬️ Breathing Exercise"
+        android:padding="15dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/button_background"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Timer Meditation Button -->
+    <Button
+        android:id="@+id/btn_timer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏳ Timer Meditation"
+        android:padding="15dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/button_background"
+        android:layout_marginBottom="15dp"/>
+
+
+</LinearLayout>

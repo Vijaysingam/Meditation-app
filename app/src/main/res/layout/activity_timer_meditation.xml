@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/timer_meditation_background">
+
+    <!-- Timer Title -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Timer-Based Meditation"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+
+    <!-- Timer Display -->
+    <TextView
+        android:id="@+id/timerTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp" />
+
+    <!-- Start/Pause Button -->
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Start"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/timerTextView"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/custom_button_background"
+        android:textColor="#FFFFFF" />
+
+    <!-- Reset Button -->
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Reset"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/startButton"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/custom_button_background"
+        android:textColor="#FFFFFF" />
+
+    <!-- Set Time Button -->
+    <Button
+        android:id="@+id/setTimeButton"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Set Time"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/resetButton"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/custom_button_background"
+        android:textColor="#FFFFFF" />
+
+</RelativeLayout>

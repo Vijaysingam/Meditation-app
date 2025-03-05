@@ -1,0 +1,37 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/guidedBackground"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- ListView for meditation options -->
+    <ListView
+        android:id="@+id/meditationListView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp" />
+
+    <!-- Meditation Text -->
+    <TextView
+        android:id="@+id/meditationText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/meditationListView"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:textSize="18sp"
+        android:textColor="#000"
+        android:text="Select a meditation to begin" />
+
+    <!-- Play/Pause Button -->
+    <Button
+        android:id="@+id/btnPlayPause"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Play"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/meditationText"
+        android:layout_marginTop="20dp" />
+
+</RelativeLayout>
