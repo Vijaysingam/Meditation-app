@@ -1,98 +1,88 @@
-🧘‍♀️ Meditation App
-Overview
+# 🧘 Meditation App
 
-The Meditation App is a lightweight Android application designed to help users improve focus, reduce stress, and build mindfulness habits. It provides guided meditation sessions, breathing exercises with animations and voice prompts, streak tracking, mood logging, and offline accessibility. Built using Java and XML in Android Studio, the app ensures a smooth user experience without requiring login or internet connectivity.
+## Overview
+The **Meditation App** is a mobile-based wellness application designed to help users reduce stress, improve focus, and build mindfulness habits.  
+It offers **guided meditation sessions, breathing exercises, streak tracking, mood logging, and daily reminders** through a simple and intuitive interface.  
+The app is built using **Java and XML in Android Studio**, ensuring offline accessibility and smooth navigation without requiring login or internet access.  
 
-✨ Features
+---
 
-Guided meditation sessions (Stress, Sleep, Focus, Quick Calm).
+## Features
+- 🌿 **Guided Meditation Sessions** (Stress Relief, Focus, Sleep, Quick Calm)  
+- 🌬 **Breathing Exercises** with inhale/exhale guidance  
+- 📅 **Streak Tracking** to motivate consistent practice  
+- 😊 **Mood Logging** with personalized suggestions  
+- 🔔 **Daily Reminders** using Android’s AlarmManager & NotificationManager  
+- 🎵 **Offline Audio Playback** with embedded audio files (no buffering)  
+- 🎨 **Simple and Calming UI/UX** accessible for all age groups  
 
-Breathing exercises with visual animations and Text-to-Speech (TTS) prompts.
+---
 
-Mood tracking with personalized meditation suggestions.
+## Technologies Used
+- **Java** (App Logic)  
+- **XML** (UI Design)  
+- **Android Studio** (IDE & Development Platform)  
+- **MediaPlayer API** (Audio Playback)  
+- **SharedPreferences** (Local Data Storage)  
+- **AlarmManager & NotificationManager** (Reminders & Notifications)  
 
-Streak tracking to motivate daily practice.
+---
 
-Fully offline access — no login or internet required.
+## Installation
 
-Simple, calming UI/UX suitable for all age groups.
-
-Daily reminders and notifications using Android’s AlarmManager and NotificationManager.
-
-🛠️ Technologies Used
-
-Java (App logic & functionality)
-
-XML (User Interface layouts)
-
-MediaPlayer API (Audio playback for guided meditations)
-
-TextToSpeech API (Breathing exercise guidance)
-
-ObjectAnimator & ValueAnimator (Breathing circle animation)
-
-SharedPreferences (Local storage for mood logs and streak tracking)
-
-AlarmManager & NotificationManager (Daily reminders)
-
-Android Studio (Development environment)
-
-📲 Installation
-
-Clone the Repository:
-
+### 1. Clone the Repository
+```bash
 git clone <repository-url>
 cd <repository-directory>
+```
 
+### 2. Open in Android Studio  
+- Launch **Android Studio**  
+- Select **Open an Existing Project**  
+- Navigate to the cloned directory  
 
-Open in Android Studio.
+### 3. Build the Project  
+- Sync Gradle files  
+- Make sure all dependencies are resolved  
 
-Build the project (Gradle will automatically sync dependencies).
+### 4. Run on Emulator or Device  
+- Connect an Android device or use an emulator  
+- Click **Run ▶** in Android Studio  
 
-Run the app on an emulator or physical Android device.
+---
 
-▶️ Usage
+## Usage
+- Launch the app directly after installation (no login required).  
+- Choose from **Stress, Focus, Sleep, or Quick Calm** meditation sessions.  
+- Use the **breathing exercise** for relaxation with visual inhale/exhale guidance.  
+- Track your **mood and daily streaks** to monitor progress.  
+- Receive **reminder notifications** to stay consistent.  
 
-On first launch, users are greeted with a Mood Popup to log how they feel.
+---
 
-The Home Screen allows access to Guided Meditation, Breathing Exercises, Quick Calm, Sleep, Focus, and Stress Relief sessions.
+## Data Handling
+- All user preferences (moods, streaks, reminders) are stored locally using **SharedPreferences**.  
+- No external servers or cloud storage are used.  
+- User privacy is fully preserved — **no login, no personal data collection**.  
 
-Mood Logs are saved locally, and suggestions are provided based on the chosen mood.
+---
 
-Notifications remind users to meditate at scheduled times.
+## Contributing
+Contributions to this project are welcome!  
+If you have suggestions for improvements or new features, feel free to fork the repo and submit a pull request.  
 
-The Streak Tracker shows the number of consecutive meditation days.
+---
 
-📂 Data Handling
+## License
+This project is licensed under the **MIT License**. See the LICENSE file for details.  
 
-Local Storage: User preferences, streaks, and mood logs are stored using SharedPreferences.
+---
 
-Offline Audio: Meditation sessions are preloaded in the APK for uninterrupted playback.
+## Acknowledgments
+- **Android Studio** – Development Environment  
+- **Java & XML** – Core development stack  
+- **MediaPlayer API** – Audio playback support  
+- **AlarmManager & NotificationManager** – Notification scheduling  
+- **SharedPreferences** – Local data storage  
 
-No personal data is collected, ensuring privacy-first design.
-
-🤝 Contributing
-
-Contributions are welcome! You can:
-
-Report bugs
-
-Suggest new features (e.g., multilingual support, more meditation categories)
-
-Submit pull requests to improve design or performance
-
-📜 License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
-
-🙏 Acknowledgments
-
-Android Studio for app development.
-
-Java & XML for robust mobile app design.
-
-MediaPlayer & TTS APIs for enriching the meditation experience.
-
-Users who inspired the app by seeking mindful, offline-friendly wellness solutions.
-
-👉 Replace <repository-url> and <repository-directory> with your GitHub repo details before publishing.
+---
